@@ -1,0 +1,110 @@
+/* ======== Estilos globales ======== */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    background-color: #f9f9f9;
+    color: #333;
+    line-height: 1.5;
+}
+
+main {
+    padding: 20px;
+}
+
+/* ======== Header y Footer ======== */
+header, footer {
+    background: linear-gradient(90deg, #333, #444);
+    color: white;
+    padding: 15px 20px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+footer a {
+    text-decoration: none;
+}
+
+header h1, footer p {
+    margin: 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-right: 15px;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: rgb(180, 180, 180);
+    text-decoration: none;
+}
+
+/* Lista de productos */
+.product-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+/*  Tarjeta de producto  */
+.product-card {
+    background: white;
+    border-radius: 10px;
+    padding: 15px;
+    width: 260px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.product-card:hover {
+    transform: translateY(-5px) scale(1.02);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.product-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: contain;
+    margin-bottom: 10px;
+}
+
+.product-card h3 {
+    font-size: 1.1rem;
+    margin: 10px 0;
+    color: #222;
+}
+
+.product-card p {
+    font-size: 0.9rem;
+    color: #666;
+}
+
+.product-card .price {
+    font-weight: bold;
+    font-size: 1.1rem;
+    color: #5254eb;
+    margin-top: 5px;
+}
+
+.product-card .rating {
+    color: #ff9900;
+    font-weight: 500;
+}
+
+/*  Responsive  */
+@media (max-width: 768px) {
+    .product-list {
+        gap: 15px;
+    }
+
+    .product-card {
+        width: 100%;
+        max-width: 350px;
+    }
+}
